@@ -1,0 +1,13 @@
+[package]
+name = "host-ipcc-comms"
+version = "0.1.0"
+edition = "2021"
+description = "Host-side IPCC client for Hubris SP over serial"
+license = "MPL-2.0"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+corncobs = "0.1"
+fletcher = "0.3"
+nix = { version = "0.26", features = ["term", "poll", "fs"] }
